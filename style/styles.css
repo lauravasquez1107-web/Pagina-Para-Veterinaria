@@ -1,0 +1,141 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Georgia, "Times New Roman", serif; background:#fff; color:#222; }
+
+.container {
+  
+  max-width: 980px;
+  margin: 20px auto;
+  padding: 0 12px;
+  border-radius:4px;
+   background:  #ffffff ;
+
+}
+
+.site-header {
+
+  background: #fff;
+  border: 2px solid #000000;
+  border-radius: 6px;
+  padding: 18px;
+  margin-bottom: 16px;
+  
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+
+.header-left { display:flex; align-items:center; gap:18px; }
+.paw-icons { font-size:26px; }
+.small-title { font-size:18px; color:#888; }
+.site-title { font-size:44px; color:#555; }
+
+.header-right img.header-image {
+  width:260px;
+  height:120px;
+  object-fit:cover;
+  border-radius:6px;
+  
+}
+
+.main-nav {
+  display:flex;
+  gap:40px;
+  justify-content:center;
+  background:  #b0abab ;
+  padding:16px 12px;
+  border-radius:8px;
+  margin-bottom:20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight:700;
+  border:1px solid #000000;
+   box-shadow: 3px 3px;
+}
+.main-nav a { color:#3d0b6b; text-decoration:underline; }
+
+
+.main-content {
+  display:grid;
+  grid-template-columns: 1fr 320px;
+  gap:22px;
+ 
+  
+}
+
+.card {
+  background: #e1dfdf ;
+  border-radius:10px;
+  padding:16px;
+  margin-bottom:18px;
+  border:1px solid #000000;
+  box-shadow: 5px 5px 10px gray;
+}
+
+.card-body {
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  font-family: Arial, Helvetica, sans-serif;
+  color:#333;
+  
+  
+}
+
+.thumb {
+  width:100px;
+  height:80px;
+  object-fit:cover;
+  border:1px solid #000000;
+  border-radius:6px;
+  
+  
+}
+
+.thumb.right { order:2; }
+
+.sidebar .appointment-card {
+  background: #e1dfdf  ;
+  border-radius:10px;
+  padding:16px;
+  border:1px solid #000000;
+  font-family: Arial, Helvetica, sans-serif;
+  
+  
+  
+}
+
+.appointment-card label { display:block; margin-top:8px; }
+
+.appointment-card input {
+  width:100%;
+  padding:7px 8px;
+  margin-top:6px;
+  border:1px solid #000000;
+  border-radius:6px;
+ 
+  
+  
+ 
+}
+
+.btn-validate {
+  margin-top:12px;
+  width:100%;
+  padding:8px 10px;
+  border-radius:6px;
+  background:#ffffff;
+  
+}
+
+.site-footer {
+  border-top:1px solid #000000;
+  padding:18px 8px;
+  text-align:center;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 23px;
+  
+  
+}
